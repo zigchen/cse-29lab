@@ -1,4 +1,7 @@
+# About Me
 
+[Home](./index.html) | [About Me](./about.html)
+---
 # About Me
 
 I am a computer science student at UCSD.
