@@ -1,4 +1,8 @@
+# Welcome to My Website
 
+[Home](./index.html) | [About Me](./about.html)
+
+---
 # Welcome to My Website
 
 **Major:** Computer Science
